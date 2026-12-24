@@ -3,7 +3,7 @@ package ru.aston.hometask.stream;
 import java.util.Comparator;
 import java.util.List;
 
-public class StudentProcessor {
+public class StudentsProcessor {
     private final static int MIN_BOOK_YEAR = 2000;
     private final static int MAX_BOOKS = 3;
 

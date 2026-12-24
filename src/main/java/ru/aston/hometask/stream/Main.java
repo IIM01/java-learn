@@ -5,6 +5,6 @@ import java.util.List;
 public class Main {
     public static void main(String[] args) {
         List<Student> students = new StudentsReader().read();
-        new StudentProcessor().process(students);
+        new StudentsProcessor().process(students);
     }
 }
