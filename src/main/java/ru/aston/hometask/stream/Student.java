@@ -1,6 +1,7 @@
 package ru.aston.hometask.stream;
 
 import java.util.List;
+import java.util.Objects;
 
 public record Student(
         int id,
@@ -10,6 +11,10 @@ public record Student(
         String group,
         List<Book> books
 ) {
+    public Student {
+        books = List.copyOf(Objects.requireNonNull(books, "У студента нет списка книг"));
+    }
+
     @Override
     public String toString() {
         return "Студент: " + firstName + " " + lastName
