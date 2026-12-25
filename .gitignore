@@ -3,6 +3,11 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
+learn.iml
+.idea
+
+### Maven ###
+target/
 
 ### Eclipse ###
 .apt_generated
